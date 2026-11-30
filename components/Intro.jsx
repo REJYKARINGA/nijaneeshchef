@@ -5,10 +5,10 @@ import SocialLinks from "./Social";
 const FULL = "NIJANEESH";
 
 // mosaic: the black coat photo is the main (big) one
-const MAIN = { src: "/chef-black-coat.png", alt: "Chef Nijaneesh in a black chef coat plating a dish", pos: "50% 28%" };
+const MAIN = { src: "/chef-black-coat.webp", alt: "Chef Nijaneesh in a black chef coat plating a dish", pos: "50% 28%" };
 const SIDE = [
-  { src: "/chef-white-coat.png", alt: "Chef Nijaneesh in a white chef coat in a professional kitchen", pos: "50% 22%" },
-  { src: "/chef-apron.png", alt: "Chef Nijaneesh in an apron cooking in a busy kitchen", pos: "50% 22%" },
+  { src: "/chef-white-coat.webp", alt: "Chef Nijaneesh in a white chef coat in a professional kitchen", pos: "50% 22%" },
+  { src: "/chef-apron.webp", alt: "Chef Nijaneesh in an apron cooking in a busy kitchen", pos: "50% 22%" },
 ];
 
 export default function Intro() {
@@ -43,7 +43,7 @@ export default function Intro() {
         <div className="mosaic rise" style={{ animationDelay: ".12s" }}>
           <img className="m-main" src={MAIN.src} alt={MAIN.alt} style={{ objectPosition: MAIN.pos }} fetchPriority="high" />
           {SIDE.map((p, i) => (
-            <img key={p.src} className={"m-side m-side-" + (i + 1)} src={p.src} alt={p.alt} style={{ objectPosition: p.pos }} loading="lazy" />
+            <img key={p.src} className={"m-side m-side-" + (i + 1)} src={p.src} alt={p.alt} style={{ objectPosition: p.pos }} decoding="async" />
           ))}
           <span className="m-badge">Chef <b>{FULL.slice(0, n) || "​"}</b><i className="caret" aria-hidden="true" /></span>
         </div>

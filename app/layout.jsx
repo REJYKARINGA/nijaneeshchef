@@ -5,7 +5,8 @@ const DESC =
   "Nijaneesh, Assistant Manager (Dietary Department), Regional Cancer Centre, Medical College, Trivandrum. Business, hospitality and collaboration.";
 
 export const metadata = {
-  metadataBase: new URL("https://nijaneeshchef.vercel.app"),
+  metadataBase: new URL("https://www.nijaneeshchef.com"),
+  alternates: { canonical: "/" },
   title: "NIJANEESH",
   openGraph: {
     title: "NIJANEESH",

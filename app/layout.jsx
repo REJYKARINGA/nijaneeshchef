@@ -7,6 +7,7 @@ const DESC =
 export const metadata = {
   metadataBase: new URL("https://www.nijaneeshchef.com"),
   alternates: { canonical: "/" },
+  verification: { google: "qPe4G6CZHwiyWAf04KGeYLeoAJf8dswkwynWq5lWAV8" },
   title: "NIJANEESH",
   openGraph: {
     title: "NIJANEESH",
